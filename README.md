@@ -1,5 +1,9 @@
 # Math Tug of War
 
+![Python](https://img.shields.io/badge/Python-3.7%2B-blue.svg)
+![Pygame](https://img.shields.io/badge/Pygame-2.x-green.svg)
+![License](https://img.shields.io/badge/License-MIT-blue.svg)
+
 Math Tug of War is a two-player educational game developed using Python and Pygame. The game combines basic mathematics with competitive gameplay, where players race to solve math problems in order to pull their opponent across the boundary line.
 
 This project is designed to demonstrate fundamental game development concepts, clean asset organization, and interactive logic using Python.
@@ -115,6 +119,8 @@ math-tug-of-war/
 - Cross-platform compatible file handling and UI rendering.
 - Simple yet extensible game logic built with the Single Responsibility Principle.
 
-## Author
+## Authors
 
-Ababil Khoerul Imam
+- Ababil Khoerul Imam
+- Alena Destria Pramesti
+- Sabrina
