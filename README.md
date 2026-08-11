@@ -1,70 +1,120 @@
-Math Tug of War
+# Math Tug of War
 
 Math Tug of War is a two-player educational game developed using Python and Pygame. The game combines basic mathematics with competitive gameplay, where players race to solve math problems in order to pull their opponent across the boundary line.
 
 This project is designed to demonstrate fundamental game development concepts, clean asset organization, and interactive logic using Python.
 
-Overview
+## Table of Contents
+- [Overview](#overview)
+- [Key Features](#key-features)
+- [Project Structure](#project-structure)
+- [Prerequisites](#prerequisites)
+- [Installation and Setup](#installation-and-setup)
+- [How to Play](#how-to-play)
+- [Controls](#controls)
+- [Technical Highlights](#technical-highlights)
+- [Author](#author)
 
-The game is played locally by two players on a single keyboard. Each correct answer moves the rope toward the player’s side, while incorrect answers result in no progress. The winner is the player who successfully pulls the opponent past the center boundary.
+## Overview
+
+The game is played locally by two players on a single keyboard. Each correct answer moves the rope toward the player's side, while incorrect answers result in no progress. The winner is the player who successfully pulls the opponent past the center boundary.
 
 The project emphasizes clarity, simplicity, and maintainable structure, making it suitable as an introductory game development portfolio piece.
 
-Key Features
+## Key Features
 
 - Local multiplayer support using a single keyboard
 - Math problem generation including addition, subtraction, multiplication, and division
 - Real-time competitive mechanics
 - Persistent leaderboard stored using JSON
 - Structured asset management for images, sounds, and fonts
+- Single Player mode against a configurable BOT
 
-Project Structure
+## Project Structure
 
-assets/  
-Contains all visual, audio, and font resources used in the game.
+```text
+math-tug-of-war/
+├── .gitignore             
+├── README.md              
+├── requirements.txt       
+├── assets/                
+│   ├── fonts/
+│   ├── images/
+│   └── sounds/
+├── data/                  
+│   └── pvbot_leaderboard.json
+└── src/                   
+    ├── __init__.py
+    ├── config.py
+    ├── assets.py
+    ├── utils.py           
+    ├── player.py          
+    ├── ui.py      
+    ├── engine.py     
+    └── main.py            
+```
 
-data/  
-Stores game-related data such as the leaderboard in JSON format.
+- `assets/`: Contains all visual, audio, and font resources used in the game.
+- `data/`: Stores game-related data such as the leaderboard in JSON format.
+- `src/`: The core source code of the application.
+  - `config.py`: Configuration variables, color palettes, and global constants.
+  - `assets.py`: Centralized asset loader for images, fonts, and sound effects.
+  - `utils.py`: Contains helpers for math logic and file operations.
+  - `player.py`: Defines the player entity and properties.
+  - `ui.py`: Manages all user interface rendering and interactions.
+  - `engine.py`: Core game logic and state management.
+  - `main.py`: Entry point and main game loop.
 
-main.py  
-The main entry point of the game, containing the core game loop and logic.
+## Prerequisites
 
-requirements.txt  
-Lists required external libraries.
+- Python 3.7 or higher installed on your system.
+- Git (optional, for cloning the repository).
 
-README.md  
-Project documentation and usage guide.
+## Installation and Setup
 
-How to Run
-
-1. Ensure Python is installed on your system.
-2. Install the required dependency:
+1. Clone this repository or download the source code:
+   ```bash
+   git clone https://github.com/ababilkhoerulimam/math-tug-of-war.git
+   cd math-tug-of-war
+   ```
+2. Install the required dependencies:
+   ```bash
    pip install -r requirements.txt
-3. Start the game:
+   ```
+3. Environment variables are not required for this project.
+
+## How to Play
+
+1. Start the game by executing the main script from the root directory:
+   ```bash
    python main.py
+   ```
+2. Select your game mode (PvP or PvBot) and difficulty level.
+3. Solve the math problems displayed on the screen as quickly as possible.
+4. The first player to pull the rope past the center target line wins!
 
-Controls
+## Controls
 
-Player 1 (left side)
-- Uses number keys 1–9 above the letter keys
+### Player 1 (Left Side)
+- Uses number keys `1-9` above the letter keys
+- Uses `/` for fractions
+- Uses `.` for decimal values
 
-Player 2 (right side)
-- Uses numpad keys 1–9
+### Player 2 (Right Side)
+- Uses numpad keys `1-9`
+- Uses numpad `/` for fractions
+- Uses numpad `.` for decimal values
 
-General
-- Press ESC to pause or exit the game
+### General
+- Press `ESC` to pause or return to the main menu.
 
-Technical Highlights
+## Technical Highlights
 
-- Built with Python and Pygame
-- Modular asset organization for scalability
-- Cross-platform compatible file handling
-- Simple yet extensible game logic
+- Built purely with Python and Pygame.
+- Modular asset organization for scalability.
+- Cross-platform compatible file handling and UI rendering.
+- Simple yet extensible game logic built with the Single Responsibility Principle.
 
-Purpose
-
-This project was created as a learning-focused game development exercise, showcasing problem-solving skills, structured coding practices, and the ability to deliver a complete playable application.
-
-Author
+## Author
 
 Ababil Khoerul Imam
