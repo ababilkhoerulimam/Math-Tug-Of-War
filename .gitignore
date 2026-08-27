@@ -3,7 +3,16 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# Environments
+# Caches and editor configurations
+.pytest_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Virtual environments
 .env
 .venv
 env/
@@ -12,5 +21,6 @@ ENV/
 env.bak/
 venv.bak/
 
-# Project specific
-data/pvbot_leaderboard.json
+# Project runtime data
+data/pvp_leaderboard.json
+
